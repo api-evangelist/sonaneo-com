@@ -1,4 +1,4 @@
-# Sonaneo account
+# Sonaneo
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,124 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Sonaneo account is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://sonaneo.com/
+Sonaneo provides an AI-powered virtual voice agent that answers WhatsApp calls for businesses in multiple languages. The platform enables users to create voice agents that handle inbound calls, summarize conversations, and integrate with existing workflows, offering pricing plans for various call volumes.
+
+**Areas:** Company · AI · VoiceAgent · WhatsApp · Business
+
+## Sonaneo on APIs.io
+
+Everything profiled for Sonaneo is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/sonaneo-com/](https://apis.io/providers/sonaneo-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Sonaneo Public API](https://apis.io/apis/sonaneo-com/sonaneo-public-api/) — Public, read‑only, unauthenticated endpoints providing Sonaneo's public information.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Sonaneo Agentic Access](https://apis.io/agentic-access/sonaneo-com/sonaneo-com-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Sonaneo Com Context](https://apis.io/jsonld/sonaneo-com/sonaneo-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Sonaneo API Rules](https://apis.io/rules/sonaneo-com/sonaneo-com-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Sonaneo Domain Security](https://apis.io/security/sonaneo-com/sonaneo-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://sonaneo.com/)
+- [Documentation](https://sonaneo.com/es/docs/mcp)
+- [API reference](https://sonaneo.com/.well-known/api-catalog)
+- [Changelog](https://sonaneo.com/es/changelog)
+- [Blog](https://sonaneo.com/es/blog)
+- [Terms of service](https://sonaneo.com/es/terminos)
+- [Privacy policy](https://sonaneo.com/es/privacidad)
+- [GitHub](https://github.com/sonaneo)
+
+## API Evangelist rating
+
+**Kin Score 29.6** — thin · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 7.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 19.0 |
+| Developer ergonomics | 18.6 |
+| Access clarity | 17.0 |
+
+**Agent readiness 38.3** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 17.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sonaneo-com/](https://apis.io/providers/sonaneo-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Sonaneo: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/sonaneo-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
